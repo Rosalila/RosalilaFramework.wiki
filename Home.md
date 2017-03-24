@@ -1,6 +1,6 @@
-#Dependencies
+# Dependencies
 
-##Instalation
+## Instalation
 
 ###Via Apt (Debian, Linux Mint, Ubuntu, etc...)
 
