@@ -2,20 +2,20 @@
 
 ## Instalation
 
-###Via Apt (Debian, Linux Mint, Ubuntu, etc...)
+### Via Apt (Debian, Linux Mint, Ubuntu, etc...)
 
 > sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl-ttf2.0-dev
 
-###Via Yum (Fedora)
+### Via Yum (Fedora)
 
 > yum install SDL-devel SDL_mixer-devel SDL_image-devel SDL_ttf-devel
 
-##Linkage
+## Linkage
 
-###Linux
+### Linux
 
 > -lGL -lSDL2 -lSDL2_image -lSDL2_ttf -lSDL2_mixer
 
-###Windows
+### Windows
 
 > -lOpenGL32 -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_mixer -lSDL2_ttf
