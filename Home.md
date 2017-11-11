@@ -4,7 +4,7 @@
 
 ### Via Apt (Debian, Linux Mint, Ubuntu, etc...)
 
-> sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl-ttf2.0-dev
+> sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev
 
 ### Via Yum (Fedora)
 
