@@ -6,6 +6,8 @@
 
 > sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev
 
+> sudo apt install g++
+
 ### Via Yum (Fedora)
 
 > yum install SDL-devel SDL_mixer-devel SDL_image-devel SDL_ttf-devel
