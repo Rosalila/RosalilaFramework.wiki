@@ -4,9 +4,7 @@
 
 ### Via Apt (Debian, Linux Mint, Ubuntu, etc...)
 
-> sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev
-
-> sudo apt install g++
+> sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev install g++
 
 ### Via Yum (Fedora)
 
